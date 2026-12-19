@@ -1,0 +1,15 @@
+{
+  "name": "lingolens-prototype",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "description": "LingoLens: AI 点词与语法解析学习工具原型",
+  "scripts": {
+    "start": "node server.js",
+    "mock": "node mock-server.js",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
